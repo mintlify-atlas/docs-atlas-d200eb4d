@@ -1,0 +1,189 @@
+{
+  "projectType": "cli-tool",
+  "projectName": "Graqle",
+  "projectDescription": "A CLI tool and Python SDK that scans any codebase into a knowledge graph, then uses graph-of-agents multi-round reasoning with 14 LLM backends to deliver architecture-aware answers with confidence scores and impact analysis.",
+  "theme": "palm",
+  "primaryColor": "#27b3a0",
+  "lightColor": "#1c736c",
+  "darkColor": "#0c1515",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/knowledge-graph",
+              "concepts/graph-of-agents",
+              "concepts/confidence-scores",
+              "concepts/drace-governance"
+            ]
+          },
+          {
+            "group": "IDE Integration",
+            "pages": [
+              "ide/overview",
+              "ide/claude-code",
+              "ide/cursor",
+              "ide/vscode",
+              "ide/windsurf"
+            ]
+          },
+          {
+            "group": "LLM Backends",
+            "pages": [
+              "backends/overview",
+              "backends/configuration",
+              "backends/ollama",
+              "backends/anthropic",
+              "backends/openai",
+              "backends/groq",
+              "backends/bedrock"
+            ]
+          },
+          {
+            "group": "Plugins",
+            "pages": [
+              "plugins/phantom",
+              "plugins/scorch"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/graqle-yaml",
+              "configuration/cloud",
+              "configuration/security-privacy"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CLI Reference",
+        "groups": [
+          {
+            "group": "Scan & Build",
+            "pages": [
+              "cli/init",
+              "cli/scan",
+              "cli/compile",
+              "cli/verify",
+              "cli/grow"
+            ]
+          },
+          {
+            "group": "Query & Reason",
+            "pages": [
+              "cli/run",
+              "cli/reason",
+              "cli/context",
+              "cli/impact",
+              "cli/preflight",
+              "cli/lessons"
+            ]
+          },
+          {
+            "group": "Teach & Learn",
+            "pages": [
+              "cli/learn",
+              "cli/learned"
+            ]
+          },
+          {
+            "group": "Cloud & Server",
+            "pages": [
+              "cli/login",
+              "cli/cloud",
+              "cli/serve",
+              "cli/studio",
+              "cli/mcp-serve",
+              "cli/doctor"
+            ]
+          },
+          {
+            "group": "Phantom & SCORCH",
+            "pages": [
+              "cli/phantom",
+              "cli/scorch"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Python SDK",
+            "pages": [
+              "api/overview",
+              "api/graqle-class",
+              "api/cogninode",
+              "api/cogniedge",
+              "api/reasoning-result"
+            ]
+          },
+          {
+            "group": "REST API",
+            "pages": [
+              "api/rest/overview",
+              "api/rest/query",
+              "api/rest/graph",
+              "api/rest/learn"
+            ]
+          },
+          {
+            "group": "MCP Tools",
+            "pages": [
+              "api/mcp/overview",
+              "api/mcp/tools"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Scans any codebase into a persistent knowledge graph (nodes, edges, risk levels)",
+    "Graph-of-Agents reasoning: multi-agent, multi-round with confidence scores",
+    "27 MCP tools for Claude Code, Cursor, VS Code Copilot, and Windsurf",
+    "Impact analysis: blast-radius BFS for any component change",
+    "Preflight governance checks before making risky code changes",
+    "14 LLM backends including fully offline Ollama",
+    "Phantom browser automation plugin for live website audits",
+    "SCORCH UX friction auditing with 13 test dimensions",
+    "Persistent lessons — institutional knowledge survives chat resets",
+    "REST API server and visual Studio dashboard"
+  ],
+  "publicApiSurface": [
+    "graq scan repo <path>",
+    "graq run <query>",
+    "graq init [--ide cursor|vscode|windsurf]",
+    "graq impact <component>",
+    "graq preflight <action>",
+    "graq context <module>",
+    "graq learn <fact>",
+    "graq compile",
+    "graq verify",
+    "graq mcp serve",
+    "graq serve",
+    "graq studio",
+    "graq phantom audit <url>",
+    "graq scorch run",
+    "graq cloud push|pull",
+    "Graqle (Python class, main SDK entry point)",
+    "CogniNode",
+    "CogniEdge",
+    "Message",
+    "ReasoningResult",
+    "GraqleConfig"
+  ]
+}
